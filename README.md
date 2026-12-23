@@ -20,27 +20,30 @@ I enjoy learning new technologies, exploring technical challenges and building p
 
 🛠️ Technical Skills
 
-Programming & Development
 
-- C / C++
-- Python
-- SQL
+## 🛠️ Technologies & Tools
 
-Operating Systems
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python" height="45" alt="C, C++, Python" />
+</p>
 
-- Linux
-- Windows
+### Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="SQL" />
+</p>
 
-Cybersecurity
+### Operating Systems
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows" height="45" alt="Linux, Windows" />
+</p>
 
-- Network Security
-- Metasploit
-- Penetration Testing (Laboratory Environments)
+### Development & Security Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,virtualbox" height="45" alt="GitHub, VirtualBox" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" height="28" alt="Metasploit" />
+</p>
 
-Development Tools
-
-- Git & GitHub
-- VirtualBox
 
 ---
 
