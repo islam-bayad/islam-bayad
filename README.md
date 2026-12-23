@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bayad Islam
 
-<!--
-**islam-bayad/islam-bayad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Étudiant en Bachelor Réseaux, Cloud et Cybersécurité**
 
-Here are some ideas to get you started:
+Titulaire d'un DUT en Sécurité Informatique et Réseaux (EST Béni Mellal).
+Passionné par les réseaux, le cloud et la cybersécurité.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Compétences
+- **Réseaux :** configuration de switches et de points d'accès
+- **Systèmes :** Linux (Ubuntu)
+- **Sécurité :** Metasploit, détection d'intrusions
+- **Programmation :** Python, C, C++, SQL
+
+## Projets
+- Infrastructure de supervision et de détection d'intrusions
+- Test d'intrusion en environnement de laboratoire (vsftpd 2.3.4)
+
+## Contact
+islam.bayad06@gmail.com
