@@ -1,19 +1,77 @@
-# Bayad Islam
+Hi, I'm Islam Bayad 👋
 
-**Étudiant en Bachelor Réseaux, Cloud et Cybersécurité**
+Networking | Cloud Computing | Cybersecurity
 
-Titulaire d'un DUT en Sécurité Informatique et Réseaux (EST Béni Mellal).
-Passionné par les réseaux, le cloud et la cybersécurité.
+🎓 Currently pursuing a Bachelor's degree in Networks, Cloud Computing and Cybersecurity.
 
-## Compétences
-- **Réseaux :** configuration de switches et de points d'accès
-- **Systèmes :** Linux (Ubuntu)
-- **Sécurité :** Metasploit, détection d'intrusions
-- **Programmation :** Python, C, C++, SQL
+I hold a DUT in Computer Networks and Information Security and I'm passionate about technology, cybersecurity, system administration and software development.
 
-## Projets
-- Infrastructure de supervision et de détection d'intrusions
-- Test d'intrusion en environnement de laboratoire (vsftpd 2.3.4)
+I enjoy learning new technologies, exploring technical challenges and building practical projects to improve my skills.
 
-## Contact
-islam.bayad06@gmail.com
+---
+
+🎓 Education
+
+- Bachelor's Degree: Networks, Cloud Computing and Cybersecurity (In Progress)
+- DUT: Computer Networks and Information Security
+- Institution: École Supérieure de Technologie de Béni Mellal
+
+---
+
+🛠️ Technical Skills
+
+Programming & Development
+
+- C / C++
+- Python
+- SQL
+
+Operating Systems
+
+- Linux
+- Windows
+
+Cybersecurity
+
+- Network Security
+- Metasploit
+- Penetration Testing (Laboratory Environments)
+
+Development Tools
+
+- Git & GitHub
+- VirtualBox
+
+---
+
+🚀 Projects
+
+I use GitHub to share my academic work, programming projects and practical experiments.
+
+My projects focus on:
+
+- Cybersecurity and Security Research
+- Programming with C++ and Python
+- System Administration
+- Technical Experiments and Learning
+
+---
+
+🎯 Currently Exploring
+
+- Cybersecurity
+- Cloud Computing
+- System Administration
+- Software Development
+
+---
+
+📫 Connect With Me
+
+- GitHub: "islam-bayad" (https://github.com/islam-bayad)
+- Email: islam.bayad06@gmail.com
+- LinkedIn: [Your LinkedIn Profile]
+
+---
+
+Learning continuously, building progressively.
