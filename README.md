@@ -18,9 +18,6 @@ I enjoy learning new technologies, exploring technical challenges and building p
 
 ---
 
-🛠️ Technical Skills
-
-
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
@@ -28,10 +25,12 @@ I enjoy learning new technologies, exploring technical challenges and building p
   <img src="https://skillicons.dev/icons?i=c,cpp,python" height="45" alt="C, C++, Python" />
 </p>
 
+
 ### Database
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" height="28" alt="SQL" />
 </p>
+
 
 ### Operating Systems
 <p align="left">
