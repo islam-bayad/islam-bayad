@@ -72,8 +72,13 @@ My projects focus on:
 
 - GitHub: "islam-bayad" (https://github.com/islam-bayad)
 - Email: islam.bayad06@gmail.com
-- LinkedIn: [Your LinkedIn Profile]
 
 ---
+
+## Future Learning Goals
+
+- Explore Cloud Computing and Cloud Security.
+- Develop practical projects in Network Administration.
+- Improve my skills in Cybersecurity and Penetration Testing.
 
 Learning continuously, building progressively.
